@@ -10,18 +10,18 @@ Getting a pull request ready for review? Use the [Code Review Checklist](guideli
 
 In the software industry Artificial intelligence tools are being more and more frequently. Agentic AI coding tools like ChatGPT, Codex, and Copilot  help developers generated tests, write, and debug code. These tools can improve productivity, however they also introduce risks when developers begin over-relying on solutions written by AI without fully understanding the intricacies of how they work.
 
-This repository is being written for my WRIT 105AI final project. The main purpose of this is to provide practical guidlines and a simple workflow for new developers to responsibly use AI assistance when developing or reviewing software.  
+This repository is being written for my WRIT 105AI final project. The main purpose of this is to provide practical guidelines and a simple workflow for new developers to responsibly use AI assistance when developing or reviewing software.  
 
-This project is designed primarily for UCSB Computer Science students who are developing software in a team setting. My intended audience is for students who are working on the legacy code base project in CMPSC 156, Advanced App Programing. However the guidlines and workflow included in this repo is intended to be useful for any junior developers or engineers who are new to using AI tools in their development workflow. 
+This project is designed primarily for UCSB Computer Science students who are developing software in a team setting. My intended audience is for students who are working on the legacy code base project in CMPSC 156, Advanced App Programing. However the guidelines and workflow included in this repo is intended to be useful for any junior developers or engineers who are new to using AI tools in their development workflow. 
 
 ## The Problem
-The biggest problem that I have encountered and witnessed while developing software begins when developers blindy trust AI-generated code since it passes automated testing.
+The biggest problem that I have encountered and witnessed while developing software begins when developers blindly trust AI-generated code since it passes automated testing.
 
 Even when AI tools generate code that is functionally correct, it is possible that the code is inefficient, produces vulnerabilities, and or is not scalable to the overall goals of the project. 
 
 Even when AI-generated code has passed all of your testing it should not be assumed that the code is efficient, secure, and has met the standard of quality you should expect when writing quality software. 
 
-**Developers should never merge code that they can not UNDERSTAND, EXPLAIN, and DEFEND, regaurdless of whether AI assistance was used in development**
+**Developers should never merge code that they can not UNDERSTAND, EXPLAIN, and DEFEND, regardless of whether AI assistance was used in development**
 
 AI should act as a tool to assist developers in solving problems and should never replace their responsibility to understand the solutions.
 
@@ -42,14 +42,14 @@ AI should act as a tool to assist developers in solving problems and should neve
 
 ### 1. Human Accountability
 
-Developers take on sole responsibility for all of the code that they submit or merge. AI tools are not able to take any amount of responsibility regaurdless of their role in the development process. Any bugs or vulnerabilities that are introduced into the code by AI tools must be found and fixed by human developers.
+Developers take on sole responsibility for all of the code that they submit or merge. AI tools are not able to take any amount of responsibility regardless of their role in the development process. Any bugs or vulnerabilities that are introduced into the code by AI tools must be found and fixed by human developers.
 
 
 ### 2. Understand Before You Merge
 
 It is integral that developers are able to explain how every part of their code works and why that specific implementation was chosen. They should also be able to explain how the new code fits in the existing code base or project. 
 
-If you are not able to explain a solution that an AI tool generated for you then you should review the code more thuroughly before submitting or approving it. 
+If you are not able to explain a solution that an AI tool generated for you then you should review the code more thoroughly before submitting or approving it. 
 
 ### 3. Tests Are Necessary, but Not Sufficient
 
@@ -89,11 +89,11 @@ This repository contains guidelines, checklists, examples, and research intended
 
 **Understand the task → Use AI assistance → Review the generated code → Test and verify → Submit a pull request → Conduct human review → Merge**
 
-The main goal of this specfic workflow is to maintain human judgement throughout each part of the development process. 
+The main goal of this specific workflow is to maintain human judgement throughout each part of the development process. 
 
 ## Research and Supporting Evidence
 
-The recommendations that are presented throughout this repository are based on research regaurding AI-assistance in software development, computer security, productivity, and human oversight. 
+The recommendations that are presented throughout this repository are based on research regarding AI-assistance in software development, computer security, productivity, and human oversight. 
 
 Instead of operating with the assumption that all AI-generated code is reliable or unreliable, I want to focus on identifying which parts of the development process AI tools can thrive in and which ones need intense human oversight or involvement in. 
 
@@ -101,9 +101,9 @@ A detailed discussion of research findings and supporting sources is available i
 
 ## Feedback and Future Improvements
 
-These guidelines are intended to be tested and improved through feedback fromn fellow student developers.
+These guidelines are intended to be tested and improved through feedback from fellow student developers.
 
-As part of this project, I will to share the repository with members of my CMPSC 156 development team and collect feedback regaurding if these recommendations were practical and benneficial to their developement process.
+As part of this project, I will to share the repository with members of my CMPSC 156 development team and collect feedback regarding if these recommendations were practical and beneficial to their development process.
 
 This feedback will help identify which guidelines are realistic for student projects and which may require further revision.
 
