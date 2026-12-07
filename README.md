@@ -19,7 +19,7 @@ The biggest problem that I have encountered and witnessed while developing softw
 
 Even when AI tools generate code that is functionally correct, it is possible that the code is inefficient, produces vulnerabilities, and or is not scalable to the overall goals of the project. 
 
-Even when AI-generated code has passed all of your testing it should not be assumed that the code is efficient, secure, and has met the standard of quality you should expect when writing quality software. 
+Even when AI-generated code has passed all of your testing, it should not be assumed that the code is efficient, secure, and has met the standard of quality you should expect when writing quality software. 
 
 **Developers should never merge code that they can not UNDERSTAND, EXPLAIN, and DEFEND, regaurdless of whether AI assistance was used in development**
 
