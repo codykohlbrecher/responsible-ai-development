@@ -83,7 +83,6 @@ This repository contains guidelines, checklists, examples, and research intended
 | [Example Code Review](workflow/example-code-review.md) | An example demonstrating how the guidelines can be applied. |
 | [Research and Sources](research/sources-and-findings.md) | Research supporting the project's recommendations. |
 | [Workshop Feedback](feedback/workshop-feedback.md) | Feedback and revisions collected from student developers. |
-| [Development Process](process/process-log.md) | Documentation of how AI and human judgment contributed to this project. |
 
 ### Recommended Workflow
 

@@ -51,6 +51,9 @@ In my CMPSC 156 class we work in development teams and regularly submit pull req
 
 - If a developer cannot explain any part of their implementation, they should investigate it or rewrite it before merging.
 
+- Before requesting PR review, explain how the change fits the existing architecture. Identify which parts of the codebase rely on the changed code and what behavior could be affected.
+
+
 My general rule is that **developers should never merge code that they cannot UNDERSTAND, EXPLAIN, and DEFEND**.
 ---
 
@@ -129,7 +132,7 @@ AI should always be used to enhance your understanding, implementation, or workf
 
 - Developers should not automatically accept the first solution that an AI tool generates.
 
-- Developers should continue developing their own programming skills along side their usage of AI. 
+- Developers should keep practicing programming without AI so they can independently review and debug the code it generates.
 
 - The final decisions about an implementation should be the responsibility of human developers. 
 

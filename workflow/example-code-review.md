@@ -63,15 +63,14 @@ Using my [Code Review Checklist](../guidelines/code-review-checklist.md), the de
 
 ## Security Review Example — HTTPS in Production
 
-Suppose AI helped write the startup code for an Express app. The PR starts the app with `app.listen(3000)`. When you are reviewing this change, you want to know what happens when a user visits the deployed site over HTTP. The server entry point shows where Express listens. The deployment configuration shows how public requests reach it.
+A reverse proxy can handle public HTTPS and forward requests to Express on port 3000. Check the deployment configuration to see where HTTPS is enforced. Suppose AI helped write the startup code for an Express app. The PR starts the app with `app.listen(3000)`. When you are reviewing this change, you want to know what happens when a user visits the deployed site over HTTP. The server entry point shows where Express listens. The deployment configuration shows how public requests reach it.
 
 ### Applying the Checklist
 
 - **Where to look:** Start at the Express server entry point and trace how public requests reach the app. If a reverse proxy handles HTTPS, check its configuration. If Express uses `trust proxy`, check that the setting matches how the proxy is configured.
-- **What to check:** Open the public HTTP URL in a test deployment where the app is configured to redirect browser traffic to HTTPS.
+- **What to check:** In a test deployment that uses the same public routing as production, request the `http://` URL for one specific page and inspect the initial response.
 - **Expected behavior:** The public HTTP URL redirects to the HTTPS version of the same page before serving the page.
-- **What to record:** Note where HTTPS is enforced, the redirect status code, and the destination URL you observed.
-
+- **What to record:** Note where HTTPS is enforced. Record the initial response’s status code and `Location` header, if present.
 ### Example PR Reviewer Handoff
 
 **Reviewer focus:** Start with the server entry point and check where the deployment handles the HTTP-to-HTTPS redirect.
